@@ -1,0 +1,1 @@
+export const API_BASE=import.meta.env.VITE_API_BASE_URL!;export async function postJSON(p,b){const r=await fetch(`${API_BASE}${p}`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});if(!r.ok)throw new Error(await r.text());return r.json();}
